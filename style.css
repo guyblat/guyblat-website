@@ -44,3 +44,10 @@ section[id]{scroll-margin-top:101px}.about{padding-block:86px 95px}.section-head
 .research-film figcaption{color:#d7e4db;font-size:13px;line-height:1.55;margin-top:10px;text-align:center}
 .research-film video::cue{color:#fff;background:rgba(13,27,27,.88)}
 @media(max-width:760px){.research-film{margin-bottom:30px}.research-film figcaption{font-size:12px}}
+
+/* Quantitative evidence within the existing case-study layout */
+.case-metrics{list-style:none;margin:0 0 19px;padding:0 0 17px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:14px 20px;border-bottom:1px solid var(--line)}
+.case-metrics li{min-width:0;display:flex;flex-direction:column;gap:5px;align-items:flex-start}
+.case-metrics .metric-value{font-size:clamp(1.55rem,2.6vw,2.05rem);line-height:1.2;color:var(--green);font-weight:700;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.case-metrics .metric-label{font-size:14px;font-weight:600;line-height:1.45;color:var(--muted)}
+@media(max-width:480px){.case-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 16px;margin-bottom:15px;padding-bottom:15px}.case-metrics li:last-child:nth-child(odd){grid-column:1/-1}.case-metrics .metric-value{font-size:1.65rem}}
