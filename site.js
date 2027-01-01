@@ -68,6 +68,8 @@
     case1Metric2Label:"Business domains",
     case1Metric3Value:"2",
     case1Metric3Label:"Years of transformation",
+    case1Metric4Value:"24 → ~1",
+    case1Metric4Label:"Critical data latency (hours)",
     case2Metric1Value:"~200",
     case2Metric1Label:"AI agents",
     case2Metric2Value:"25",
