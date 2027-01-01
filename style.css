@@ -37,3 +37,10 @@ section[id]{scroll-margin-top:101px}.about{padding-block:86px 95px}.section-head
 @media(max-width:1020px){.case-study{gap:35px}}
 @media(min-width:761px) and (max-width:920px){.nav-shell nav{gap:12px}.nav-shell nav a{font-size:13px}.nav-shell{gap:14px}}
 @media(max-width:760px){.about{padding-bottom:50px}.case-studies{padding-block:37px 53px}.case-studies .section-heading{margin-bottom:23px}.case-study{grid-template-columns:1fr;gap:16px;padding:25px 0}.case-heading h3{font-size:1.45rem;max-width:none}.case-context{font-size:13px;margin-bottom:8px}.case-copy p{font-size:16px}.case-copy p+p{margin-top:11px}}
+
+/* Agentic Enterprise vision film */
+.research-film{max-width:900px;margin:0 auto 44px}
+.research-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#142729;border:1px solid #5c7968;border-radius:var(--radius)}
+.research-film figcaption{color:#d7e4db;font-size:13px;line-height:1.55;margin-top:10px;text-align:center}
+.research-film video::cue{color:#fff;background:rgba(13,27,27,.88)}
+@media(max-width:760px){.research-film{margin-bottom:30px}.research-film figcaption{font-size:12px}}

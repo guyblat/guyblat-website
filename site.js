@@ -67,6 +67,9 @@
     researchSub:'What might an organization look like when people and agents don’t just work side by side, but truly collaborate?',
     researchP:'I am exploring an architecture that combines hierarchical direction and accountability with a network of collaboration spaces, shared knowledge and context, and bottom-up initiative. Its compass is value, meaning and freedom.',
     researchCaveat:'This is a vision for organizational design and an invitation to explore together. It is not a validated methodology or a promise of outcomes.',
+    filmLabel:'The Agentic Enterprise film',
+    filmCaption:'Vision film · 3:17 · Hebrew narration, English and Hebrew subtitles',
+    filmFallback:'Watch the film (MP4)',
     cover1Alt:'Cover of The Agentic Enterprise paper',
     cover2Alt:'Cover of the research appendix',
     pub1Meta:'Vision paper · December 2026 · English',
@@ -108,6 +111,15 @@
     const d = lang === 'en' ? en : he;
     root.lang = lang;
     root.dir = lang === 'en' ? 'ltr' : 'rtl';
+    // Match caption defaults to the site language. The native player still lets
+    // viewers switch subtitles or turn them off at any time.
+    const film = document.getElementById('agentic-film');
+    if (film) {
+      const tracks = [...film.querySelectorAll('track[kind="subtitles"]')];
+      tracks.forEach(t => { t.default = t.srclang === lang; if (t.track) t.track.mode = 'disabled'; });
+      const selected = tracks.find(t => t.srclang === lang);
+      if (selected?.track) selected.track.mode = 'showing';
+    }
     localizedAssets.forEach(({el, attr, he, en}) => el.setAttribute(attr, lang === 'en' ? en : he));
     nodes.forEach(el => {el.textContent = d[el.dataset.i] ?? he[el.dataset.i];});
     alts.forEach(el => {el.setAttribute('alt', d[el.dataset.alt] ?? he[el.dataset.alt]);});
