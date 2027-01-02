@@ -38,6 +38,7 @@
     aboutHeading:'At the intersection of technology, organizations and people.',
     aboutP1:'For more than two decades, I have worked at the intersection of technology, data and organizational change, across financial and industrial enterprises, technology companies and ventures.',
     aboutP2:'In recent years I have led data platform modernization, BI transformation and enterprise AI initiatives, seeing first-hand how technology meets human and organizational realities. Along the way, I move between shaping strategic direction and hands-on delivery.',
+    aboutRecognition:"My work has received organizational and professional recognition over the years, including CEO excellence awards at Gilon and Bank of Jerusalem, a project management award from PMI, an award from Israel’s Chamber of Information Technology, and several IT Awards.",
     aboutP3:'Alongside my professional work, I participate in voluntary research communities exploring new ways to organize, learn and collaborate. The connection between these worlds shapes my approach as a Change Architect.',
     exp1Head:'Data transformation',
     exp1Desc:'Platform modernization, architecture, business intelligence and business semantics.',
